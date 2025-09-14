@@ -1,0 +1,12 @@
+pip install numpy==1.24.4
+pip install pandas==2.2.2
+pip install opencv-python==4.9.0.80
+pip install tensorflow==2.11
+pip install mediapipe==0.10
+pip install protobuf==3.20.3
+pip install streamlit==1.49.1
+pip install pygame==2.6.1
+pip install torch torchvision torchaudio
+pip install -U ultralytics
+python [nama file].py
+streamlit run {None Yolo file}.py
